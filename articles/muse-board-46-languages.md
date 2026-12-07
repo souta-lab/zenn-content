@@ -3,7 +3,7 @@ title: "招待コード掲示板を46言語で公開した。コードは投稿�
 emoji: "🌐"
 type: "tech"
 topics: ["個人開発", "muse", "データ", "web開発"]
-published: false
+published: true
 ---
 
 ## 何を作ったか
