@@ -135,3 +135,4 @@ Gemini 側は、[カスタムコネクタ](https://gemini.google.com/customize/c
 コードは全部公開してあるので、同じようなことをしたい人の参考になれば。
 
 - shell-mcp: https://github.com/souta-lab/shell-mcp
+
