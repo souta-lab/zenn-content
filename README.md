@@ -14,4 +14,4 @@ Zenn（@s0u7a）の記事を Git 管理するためのリポジトリ。Zenn の
 
 ## 現在の記事
 
-- `articles/muse-board-46-languages.md` — 「招待コード掲示板を46言語で公開した。コードは投稿から1分で使われていた」（下書き、`published: false`）
+- `articles/muse-board-46-languages.md`: 「招待コード掲示板を46言語で公開した。コードは投稿から1分で使われていた」（下書き、`published: false`）
