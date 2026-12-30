@@ -3,7 +3,7 @@ title: "BOOTH売上CSVの「引き継ぎ」でつまずく所：注文単位の�
 emoji: "🧾"
 type: "tech"
 topics: ["booth", "csv", "確定申告", "freee", "javascript"]
-published: false
+published: true
 ---
 
 ## 先に結論
